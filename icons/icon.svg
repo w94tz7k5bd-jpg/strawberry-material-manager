@@ -1,41 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3a9b62"/><stop offset="1" stop-color="#17603a"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.9">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f3f7ef"/><stop offset="0.5" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ebdc"/>
-    </linearGradient>
-    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7fcf62"/><stop offset="1" stop-color="#2f8f45"/>
-    </linearGradient>
-    <filter id="sh" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#08331c" flood-opacity="0.4"/></filter>
-  </defs>
-  <rect width="1024" height="1024" fill="url(#bg)"/>
-  <rect width="1024" height="1024" fill="url(#glow)"/>
-  <!-- bottle -->
-  <g filter="url(#sh)">
-    <path d="M448 232 H576 V292 C576 326 716 346 716 420 V806 Q716 902 620 902 H404 Q308 902 308 806 V420 C308 346 448 326 448 292 Z" fill="url(#bottle)"/>
-  </g>
-  <rect x="426" y="138" width="172" height="104" rx="22" fill="#14502f"/>
-  <rect x="426" y="138" width="172" height="104" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="4"/>
-  <g stroke="#14502f" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round">
-    <line x1="456" y1="168" x2="456" y2="214"/><line x1="490" y1="168" x2="490" y2="214"/><line x1="524" y1="168" x2="524" y2="214"/><line x1="558" y1="168" x2="558" y2="214"/>
-  </g>
-  <!-- measure ticks -->
-  <g stroke="#7fb68e" stroke-width="12" stroke-linecap="round">
-    <line x1="632" y1="436" x2="676" y2="436"/><line x1="650" y1="480" x2="676" y2="480"/><line x1="632" y1="524" x2="676" y2="524"/>
-  </g>
-  <!-- label -->
-  <rect x="352" y="440" width="270" height="400" rx="46" fill="#e4f3df"/>
-  <!-- seedling -->
-  <g>
-    <path d="M512 780 C 512 730 512 690 512 640" fill="none" stroke="#2f8f45" stroke-width="22" stroke-linecap="round"/>
-    <path d="M512 668 C 440 676 392 636 384 560 C 462 552 514 598 512 668 Z" fill="url(#leaf)"/>
-    <path d="M512 640 C 586 646 636 604 642 524 C 560 520 508 568 512 640 Z" fill="url(#leaf)"/>
-    <path d="M430 790 Q512 760 594 790" fill="none" stroke="#8b6b3d" stroke-width="18" stroke-linecap="round"/>
-  </g>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc9bd"/><stop offset="1" stop-color="#e6f5d2"/></linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#ffdc6b"/><stop offset="1" stop-color="#ffb934"/></radialGradient>
+<linearGradient id="lf1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45b867"/><stop offset="1" stop-color="#23844c"/></linearGradient>
+<linearGradient id="lf2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f9e57"/><stop offset="1" stop-color="#16653a"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9fd0"/><stop offset="1" stop-color="#1f6f9f"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#sky)"/>
+<circle cx="512" cy="600" r="270" fill="url(#sun)"/>
+<g stroke="#ffbe3d" stroke-width="30" stroke-linecap="round"><line x1="213" y1="461" x2="149" y2="431"/><line x1="304" y1="344" x2="260" y2="289"/><line x1="438" y1="278" x2="422" y2="210"/><line x1="586" y1="278" x2="602" y2="210"/><line x1="720" y1="344" x2="764" y2="289"/><line x1="811" y1="461" x2="875" y2="431"/></g>
+<path d="M0 700 Q128 650 256 700 T512 700 T768 700 T1024 700 V1024 H0Z" fill="#8a5d36"/>
+<path d="M0 700 Q128 650 256 700 T512 700 T768 700 T1024 700" fill="none" stroke="#a87848" stroke-width="14"/>
+<path d="M0 805 Q128 760 256 805 T512 805 T768 805 T1024 805 V1024 H0Z" fill="#5d3b21"/>
+<path d="M0 905 Q128 862 256 905 T512 905 T768 905 T1024 905 V1024 H0Z" fill="url(#wt)"/>
+<path d="M120 960 Q170 940 220 960 M420 975 Q470 955 520 975 M720 960 Q770 940 820 960" fill="none" stroke="#bfe6f7" stroke-width="12" stroke-linecap="round"/>
+<path d="M512 720 V440" stroke="#15663a" stroke-width="40" stroke-linecap="round"/>
+<path d="M512 560 C 400 580 310 520 296 400 C 418 386 516 456 512 560Z" fill="url(#lf1)"/>
+<path d="M512 500 C 628 514 724 450 738 330 C 616 316 508 384 512 500Z" fill="url(#lf2)"/>
+<path d="M512 548 C 470 510 400 470 340 430 M512 490 C 556 450 640 400 700 370" fill="none" stroke="#d6f3d0" stroke-opacity="0.75" stroke-width="12" stroke-linecap="round"/>
 </svg>
