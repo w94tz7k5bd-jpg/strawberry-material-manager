@@ -94,7 +94,10 @@ var _al=window.alert,_cf=window.confirm,_pr=window.prompt,_op=window.open;
 window.alert=function(m){return _al.call(window,tr(m))};
 window.confirm=function(m){return _cf.call(window,tr(m))};
 window.prompt=function(m,d){return _pr.call(window,tr(m),d)};
-window.open=function(){var w=_op.apply(window,arguments);if(w&&LANG!=='zh-TW'){try{var d=w.document,dw=d.write.bind(d);d.write=function(h){return dw(trHtml(h))}}catch(e){}}return w};
+var NATIVE=!!(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.native);
+function nativePost(o){try{window.webkit.messageHandlers.native.postMessage(o);return true}catch(e){return false}}
+if(NATIVE){var _ac=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){var a=this;if(a.download&&/^blob:/.test(a.href)){fetch(a.href).then(function(r){return r.blob()}).then(function(b){var fr=new FileReader();fr.onload=function(){nativePost({kind:'file',name:a.download,data:String(fr.result).split(',')[1]||''})};fr.readAsDataURL(b)});return}return _ac.call(a)}}
+window.open=function(){if(NATIVE&&arguments[0]===''){var buf='';return{document:{open:function(){buf=''},write:function(h){buf+=(LANG!=='zh-TW'?trHtml(h):h)},close:function(){nativePost({kind:'print',html:buf})}},focus:function(){},print:function(){},close:function(){}}}var w=_op.apply(window,arguments);if(w&&LANG!=='zh-TW'){try{var d=w.document,dw=d.write.bind(d);d.write=function(h){return dw(trHtml(h))}}catch(e){}}return w};
 window.I18N={tr:tr,get lang(){return LANG},
  cell:function(v){return typeof v==='string'?tr(v):v},
  fname:function(n){return LANG==='zh-TW'?n:tr(n).replace(/\s+/g,'_')},
