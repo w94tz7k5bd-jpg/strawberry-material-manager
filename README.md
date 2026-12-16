@@ -28,6 +28,12 @@
 - 清除 Safari 網站資料或更換手機前，請先到「設定」匯出備份
 - 天氣功能會把座標送到 Open-Meteo 取得天氣；AI 辨識會把照片送到你自己選的服務
 
+## 資料來源與致謝
+
+- 天氣資料：[Open-Meteo.com](https://open-meteo.com/)，依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。Open-Meteo 免費服務僅限非商業使用，若用於商業販售請改用其付費方案
+- AI 標籤辨識（選用）：由使用者自行提供金鑰，串接 Google Gemini、OpenAI 或 Anthropic 的服務，費用與條款依各服務規定
+- Safari、iPhone、iCloud、Google Drive、Dropbox 等名稱為各自所有人的商標，本專案僅用於說明操作，與其無隸屬或背書關係
+
 ## 技術說明
 
 單一檔案的純 HTML／CSS／JavaScript，無外部相依套件。`sw.js` 提供離線快取，`manifest.json` 與 `icons/` 提供安裝所需資訊。部署在 GitHub Pages。
